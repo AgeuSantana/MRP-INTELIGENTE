@@ -1,0 +1,55 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+ENV/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Arquivo de variáveis de ambiente
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Dados sensíveis e CSVs locais (comentar se quiser versioná-los)
+data/
+*.csv
+
+# Cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Dependências do pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Arquivos de saída
+output/
+results/
+*.log
+
+# Banco de dados local
+*.db
+*.sqlite3
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
