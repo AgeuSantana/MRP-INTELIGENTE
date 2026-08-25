@@ -1,7 +1,7 @@
-# CLAUDE.md — MRP Analytics | Aliança Metalúrgica S/A
+MRP Analytics
 
 ## Contexto do Projeto
-Sistema de avaliação de acurácia e eficiência do MRP Protheus, desenvolvido pelo analista de PCP da Aliança Metalúrgica S/A. A empresa utiliza o ERP Protheus (TOTVS) em todos os módulos exceto MRP, que está em fase de implantação e testes.
+Sistema de avaliação de acurácia e eficiência do MRP Protheus. A empresa utiliza o ERP Protheus (TOTVS) em todos os módulos exceto MRP, que está em fase de implantação e testes.
 
 ## Objetivo
 Medir a acurácia e eficiência das primeiras rodadas do MRP usando dados reais exportados do Protheus, com evolução futura para conexão direta ao banco de dados.
