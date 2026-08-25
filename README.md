@@ -1,10 +1,10 @@
 # MRP INTELIGENTE — Sistema de Análise de Acurácia do MRP
 
-Um sistema completo de avaliação de acurácia e eficiência do MRP Protheus da Aliança Metalúrgica S/A, com análise estatística, machine learning e dashboards interativos em Power BI.
+Um sistema completo de avaliação de acurácia e eficiência do MRP Protheus com análise estatística, machine learning e dashboards interativos em Power BI.
 
 ## 📋 Contexto do Projeto
 
-A Aliança Metalúrgica S/A utiliza o ERP Protheus (TOTVS) em todos os módulos. O MRP está em fase de implantação e testes. Este projeto mede a qualidade das primeiras rodadas do MRP usando dados reais exportados do Protheus.
+Empresas utiliza o ERP Protheus (TOTVS) em todos os módulos. O MRP está em fase de implantação e testes. Este projeto mede a qualidade das primeiras rodadas do MRP usando dados reais exportados do Protheus.
 
 ## 🎯 Objetivos
 
@@ -155,12 +155,8 @@ python src/agente.py
 
 ## 👤 Autores
 
-- **Analista de PCP** — Aliança Metalúrgica S/A
+- Ageu Santana Souza
 
-## 📝 Licença
 
-Este projeto é propriedade da Aliança Metalúrgica S/A.
-
----
 
 **Última atualização:** Junho de 2026
